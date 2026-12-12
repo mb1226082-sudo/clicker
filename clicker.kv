@@ -1,0 +1,31 @@
+<MenuScreen>
+    BoxLayout:
+        orientation: 'vertical'
+        padding:  20
+        spacing:  20
+        Label:
+            text: "Main Menu"
+            font_size: 60
+        Button:
+            text: "Play"
+            font_size: 30 
+            on_press: root.go_game()
+        Button:
+            text: "Setting"
+            font_size: 30
+            
+<GameScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        padding:  dp(20)
+        spacing:  dp(20)
+        
+        Label:
+            text: 'Game Start'
+            font_size:  60     
+        Button: 
+            text: 'Back'
+            font_size: dp(30)
+            on_press: root.go_menu()
+<Rock>
+    
